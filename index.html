@@ -27,7 +27,7 @@ button,select,input,textarea{font:inherit;color:inherit}
 .vid{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;border:2px solid var(--row2);position:relative}
 .vid:focus-visible{outline:none;border-color:#fff;box-shadow:0 0 0 3px var(--acc)}
 video{width:100%;height:100%;display:block;background:#000}
-#msg{position:absolute;inset:auto 0 0 0;padding:6px 10px;background:#000a;font-size:13px;display:none}
+#msg{position:absolute;inset:auto 0 0 0;padding:6px 10px;background:#000c;font-size:13px;display:none}
 #toast,#exit{display:none}
 body.fs .vid{position:fixed;inset:0;z-index:50;border:0;border-radius:0;aspect-ratio:auto;touch-action:none}
 body.fs #toast{display:block;position:absolute;top:calc(14px + env(safe-area-inset-top));left:16px;max-width:70%;padding:8px 14px;border-radius:10px;background:#000a;font-size:20px;opacity:0;transition:opacity .25s;pointer-events:none}
@@ -100,6 +100,7 @@ textarea{height:80px;resize:vertical}
   <p id="err" style="color:#ff9a9a;margin:10px 0 0;font-size:14px"></p>
 </dialog>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.11.12/shaka-player.compiled.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js"></script>
 <script>
 const $ = id => document.getElementById(id);
@@ -107,17 +108,15 @@ const store = {
   get(k, d){ try{ const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); }catch(e){ return d; } },
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
-let channels = [], favs = new Set(store.get('favs', [])), tab = 'all', cur = null, hls = null;
+let channels = [], favs = new Set(store.get('favs', [])), tab = 'all', cur = null, hls = null, shakaPlayer = null;
 let fs = false, armed = false, afT = null, tT = null;
 const v = $('v');
 const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
-/* ---------- offline app shell (needs HTTPS) ---------- */
 if('serviceWorker' in navigator && location.protocol.indexOf('http') === 0){
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 
-/* ---------- layout ---------- */
 function applyLayout(){
   const pref = store.get('layout', 'auto');
   $('app').className = pref === 'auto' ? (innerWidth > innerHeight ? 'tv' : 'phone') : pref;
@@ -126,7 +125,20 @@ addEventListener('resize', applyLayout);
 addEventListener('orientationchange', () => setTimeout(applyLayout, 250));
 const isTv = () => $('app').classList.contains('tv');
 
-/* ---------- playlist ---------- */
+function parseClearKey(rawKey){
+  if(!rawKey) return null;
+  const map = {};
+  for(const pair of rawKey.split(',')){
+    const parts = pair.trim().split(':');
+    if(parts.length === 2){
+      const kid = parts[0].trim().replace(/-/g, '').toLowerCase();
+      const key = parts[1].trim().replace(/-/g, '').toLowerCase();
+      if(kid && key) map[kid] = key;
+    }
+  }
+  return Object.keys(map).length ? map : null;
+}
+
 function parseM3U(text){
   const out = [], seen = new Set();
   let meta = null;
@@ -136,19 +148,38 @@ function parseM3U(text){
       meta = {
         name: l.slice(l.lastIndexOf(',') + 1).trim() || 'Channel',
         logo: (l.match(/tvg-logo="([^"]*)"/) || [])[1] || '',
-        grp: (l.match(/group-title="([^"]*)"/) || [])[1] || ''
+        grp: (l.match(/group-title="([^"]*)"/) || [])[1] || '',
+        manifestType: '',
+        licenseKey: ''
       };
+    } else if(l.startsWith('#KODIPROP:')){
+      if(!meta) meta = { name: 'Channel', logo: '', grp: '', manifestType: '', licenseKey: '' };
+      if(l.includes('inputstream.adaptive.manifest_type=')){
+        meta.manifestType = l.split('=')[1].trim().toLowerCase();
+      } else if(l.includes('inputstream.adaptive.license_key=')){
+        meta.licenseKey = l.slice(l.indexOf('=') + 1).trim();
+      }
     } else if(l && !l.startsWith('#')){
-      if(!seen.has(l)){ seen.add(l); out.push({ name: meta ? meta.name : l, logo: meta ? meta.logo : '', grp: meta ? meta.grp : '', url: l }); }
+      if(!seen.has(l)){
+        seen.add(l);
+        out.push({
+          name: meta ? meta.name : l,
+          logo: meta ? meta.logo : '',
+          grp: meta ? meta.grp : '',
+          manifestType: meta ? meta.manifestType : '',
+          licenseKey: meta ? meta.licenseKey : '',
+          url: l
+        });
+      }
       meta = null;
     }
   }
   return out;
 }
+
 async function loadPlaylist(){
   const url = store.get('plUrl', ''), text = store.get('plText', '');
   let src = text;
-  // nothing saved yet: load the demo playlist.m3u that sits next to this page (same site, so no CORS problem)
   if(!src && !url){
     try{ const r = await fetch('playlist.m3u', { cache: 'no-cache' }); if(r.ok) src = await r.text(); }catch(e){}
   }
@@ -159,11 +190,10 @@ async function loadPlaylist(){
   channels = src ? parseM3U(src) : [];
   render();
   const last = store.get('last', '');
-  const start = channels.find(c => c.url === last);
+  const start = channels.find(c => c.url === last) || channels[0];
   if(start) play(start);
 }
 
-/* ---------- list ---------- */
 const visible = () => channels.filter(c => tab === 'all' || favs.has(c.url));
 function render(){
   const list = $('list'), items = visible();
@@ -208,29 +238,61 @@ function toggleFav(c){
   if(i >= 0 && $('list').children[i]) $('list').children[i].focus();
 }
 
-/* ---------- player ---------- */
 function say(t){ const m = $('msg'); m.textContent = t; m.style.display = t ? 'block' : 'none'; }
 function toast(t){
   const e = $('toast'); e.textContent = t || ''; e.style.opacity = 1;
   clearTimeout(tT); tT = setTimeout(() => { e.style.opacity = 0; }, 2200);
 }
-function play(c){
+
+async function cleanupPlayer(){
+  if(hls){ hls.destroy(); hls = null; }
+  if(shakaPlayer){
+    try{ await shakaPlayer.unload(); }catch(e){}
+  }
+  v.removeAttribute('src');
+  v.load();
+}
+
+async function play(c){
   cur = c; store.set('last', c.url);
   $('now').textContent = c.name;
   say('Loading\u2026');
-  if(hls){ hls.destroy(); hls = null; }
-  v.removeAttribute('src'); v.load();
-  const native = v.canPlayType('application/vnd.apple.mpegurl');
-  const plain = /\.(mp4|mkv|webm|mp3|aac)(\?|$)/i.test(c.url);
-  if(plain || (ios && native) || !(window.Hls && Hls.isSupported())){ v.src = c.url; }
-  else {
-    hls = new Hls({ lowLatencyMode: true });
-    hls.loadSource(c.url); hls.attachMedia(v);
-    hls.on(Hls.Events.ERROR, (_, d) => { if(d.fatal) say('This channel is not available right now.'); });
+  await cleanupPlayer();
+
+  const isDash = c.manifestType === 'dash' || /\.mpd(\?|$)/i.test(c.url) || Boolean(c.licenseKey);
+  const clearKeys = parseClearKey(c.licenseKey);
+
+  if(isDash && window.shaka && shaka.Player.isBrowserSupported()){
+    try{
+      if(!shakaPlayer) shakaPlayer = new shaka.Player(v);
+      shakaPlayer.configure({
+        drm: clearKeys ? { clearKeys } : {}
+      });
+      await shakaPlayer.load(c.url);
+      say('');
+      const p = v.play(); if(p && p.catch) p.catch(() => say('Tap the video to play'));
+    }catch(err){
+      const mixed = location.protocol === 'https:' && c.url.startsWith('http://');
+      say(mixed ? 'Blocked by browser: HTTP stream on HTTPS site (or CORS).' : 'Stream unavailable or blocked by CORS/DRM in browser.');
+    }
+  } else {
+    const native = v.canPlayType('application/vnd.apple.mpegurl');
+    const plain = /\.(mp4|mkv|webm|mp3|aac)(\?|$)/i.test(c.url);
+    if(plain || (ios && native) || !(window.Hls && Hls.isSupported())){
+      v.src = c.url;
+    } else {
+      hls = new Hls({ lowLatencyMode: true });
+      hls.loadSource(c.url); hls.attachMedia(v);
+      hls.on(Hls.Events.ERROR, (_, d) => { if(d.fatal) say('This channel is not available right now.'); });
+    }
+    const p = v.play(); if(p && p.catch) p.catch(() => say('Tap the video to play'));
+    v.onplaying = () => say('');
+    v.onerror = () => {
+      const mixed = location.protocol === 'https:' && c.url.startsWith('http://');
+      say(mixed ? 'Blocked by browser: HTTP stream on HTTPS site.' : 'This channel is not available right now.');
+    };
   }
-  const p = v.play(); if(p && p.catch) p.catch(() => say('Tap the video to play'));
-  v.onplaying = () => say('');
-  v.onerror = () => say('This channel is not available right now.');
+
   try{
     if('mediaSession' in navigator && window.MediaMetadata)
       navigator.mediaSession.metadata = new MediaMetadata({ title: c.name, artist: 'Live TV', artwork: c.logo ? [{ src: c.logo }] : [] });
@@ -240,6 +302,7 @@ function play(c){
   render();
   if(i >= 0 && $('list').children[i]) $('list').children[i].focus();
 }
+
 function pick(c){ play(c); armAuto(); }
 function step(d){
   let l = visible(); if(!l.length) l = channels; if(!l.length) return;
@@ -249,7 +312,6 @@ function step(d){
 }
 v.addEventListener('click', () => { if(fs) toast(cur && cur.name); else if(v.paused) v.play().catch(() => {}); });
 
-/* ---------- fullscreen, media buttons, swipe ---------- */
 function bindMedia(on){
   if(!('mediaSession' in navigator)) return;
   try{
@@ -294,12 +356,10 @@ $('vidbox').addEventListener('touchend', e => {
   if(!fs) return;
   const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
   if(Math.max(Math.abs(dx), Math.abs(dy)) < 60) return;
-  // swipe up / left = next channel, swipe down / right = previous channel
   const next = Math.abs(dx) > Math.abs(dy) ? dx < 0 : dy < 0;
   step(next ? 1 : -1);
 }, { passive: true });
 
-/* ---------- auto fullscreen (TV layout, 3 s without input) ---------- */
 function armAuto(){
   clearTimeout(afT); armed = false;
   if(!store.get('auto', true) || !isTv() || fs || !cur) return;
@@ -308,7 +368,6 @@ function armAuto(){
 ['keydown', 'pointerdown', 'wheel', 'touchmove'].forEach(ev => addEventListener(ev, () => { if(armed) armAuto(); }, { passive: true }));
 $('list').addEventListener('scroll', () => { if(armed) armAuto(); });
 
-/* ---------- list keys, tabs, settings ---------- */
 $('list').addEventListener('keydown', e => {
   if(e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
   const rows = [...$('list').querySelectorAll('.ch')], i = rows.indexOf(document.activeElement);
