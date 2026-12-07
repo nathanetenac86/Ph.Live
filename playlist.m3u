@@ -1,4 +1,6 @@
 ﻿#EXTM3U
+#EXTINF:-1 tvg-id="donate" tvg-name="Support the Developer" tvg-logo="" group-title="Donate",Support the Developer
+https://raw.githubusercontent.com/nathanetenac86/Ph.Live/main/donate.mp4
 #EXTINF:-1 group-title="Local" tvg-logo="https://i.imgur.com/FTAa2Pj.png",Kapamilya Channel HD
 #EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
