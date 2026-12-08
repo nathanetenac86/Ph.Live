@@ -552,6 +552,8 @@ https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/Q1MSjAx.png" group-title="Local",Crunchyroll
 https://jmp2.uk/rok-307b3b9ea321539b9688148fc97a8bfd.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/z01Ui37.png" group-title="Local",Anime X Hidive
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.wurl.tv/
 https://amc-anime-x-hidive-1-us.tablo.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Local" tvg-id="" tvg-logo="https://i.imgur.com/AF2OEqu.png",Disney Channel
 #KODIPROP:inputstream.adaptive.manifest_type=dash
