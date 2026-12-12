@@ -16,7 +16,7 @@ http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd?AuthInfo=v87H
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.iwanttfc.com/
-https://absp-live.akamaized.net/dash/live/2099522/gnews3/manifest.mpd?hdntl=exp=1796961894~acl=%2f*~id=8f82e61d-35ea-4adb-8993-25eaa3d16cc2~data=hdntl~hmac=8db1473364ab6d32236858917f9f5ad8cf75d849dd8aa77c6f2c22141ca3530f&app_bundle=&app_name=iwant&app_store_url=&channel_name=GMANewsTV&conparid=e866123c-b06a-4e4f-89cc-d23d9203d4ca&contentType=Channel&content_id=e866123c-b06a-4e4f-89cc-d23d9203d4ca&content_livestream=1&content_producer_name=GMA&coppa=0&did=440ffda9-1cf4-5790-ae3a-497fa1483f96&dnt=0&dur=0&gdpr=0&gdpr_consent=0&genre=News&ifa_type=PPID&language=fil&lmt=0&network_name=GMA&pmxd=%7B%7BPOD_MAX_DUR_MILLIS%7D%7D&rating=13%2B&sid=8f82e61d-35ea-4adb-8993-25eaa3d16cc2&title=GMANewsTV&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Safari%2F537.36&url=https%3A%2F%2Fwww.iwanttfc.com%2Fcontent%2Fe866123c-b06a-4e4f-89cc-d23d9203d4ca&us_privacy=1---&sentinel=awake
+https://absp-live.akamaized.net/dash/live/2099522/gnews3/manifest.mpd?hdntl=exp=1797025091~acl=%2f*~id=98a136bd-1998-445e-8839-c5b7ff445ea6~data=hdntl~hmac=c01ca3ed5a35ce38fd11d07179d44d32690f5a02bd90c5144cec9384130d7645&app_bundle=&app_name=iwant&app_store_url=&channel_name=GMANewsTV&conparid=e866123c-b06a-4e4f-89cc-d23d9203d4ca&contentType=Channel&content_id=e866123c-b06a-4e4f-89cc-d23d9203d4ca&content_livestream=1&content_producer_name=GMA&coppa=0&did=440ffda9-1cf4-5790-ae3a-497fa1483f96&dnt=0&dur=0&gdpr=0&gdpr_consent=0&genre=News&ifa_type=PPID&language=fil&lmt=0&network_name=GMA&pmxd=%7B%7BPOD_MAX_DUR_MILLIS%7D%7D&rating=13%2B&sid=98a136bd-1998-445e-8839-c5b7ff445ea6&title=GMANewsTV&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Safari%2F537.36&url=https%3A%2F%2Fwww.iwanttfc.com%2Fcontent%2Fe866123c-b06a-4e4f-89cc-d23d9203d4ca&us_privacy=1---&sentinel=awake
 #EXTINF:-1 group-title="Local" tvg-id="" tvg-logo="https://i.imgur.com/H2tmlsz.png" ,GMA Life TV
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -24,7 +24,7 @@ https://absp-live.akamaized.net/dash/live/2099522/gnews3/manifest.mpd?hdntl=exp=
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.iwanttfc.com/
-https://absp-live.akamaized.net/dash/live/2099522/glife3/manifest.mpd?hdntl=exp=1796961913~acl=%2f*~id=24806b82-88d6-412f-be2d-5d1a7e9685ce~data=hdntl~hmac=57665ec08a2cc870dfb4d049a03f7fe6340df5060ac75095bfe7c76c58d5f363&app_bundle=&app_name=iwant&app_store_url=&channel_name=GMALifeTV&conparid=c1df52cb-7b2e-44e0-9e61-74167d1c7624&contentType=Channel&content_id=c1df52cb-7b2e-44e0-9e61-74167d1c7624&content_livestream=1&content_producer_name=GMA&coppa=0&did=440ffda9-1cf4-5790-ae3a-497fa1483f96&dnt=0&dur=0&gdpr=0&gdpr_consent=0&genre=Lifestyle%2CTalk&ifa_type=PPID&language=fil&lmt=0&network_name=GMA&pmxd=%7B%7BPOD_MAX_DUR_MILLIS%7D%7D&rating=13%2B&sid=24806b82-88d6-412f-be2d-5d1a7e9685ce&title=GMALifeTV&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Safari%2F537.36&url=https%3A%2F%2Fwww.iwanttfc.com%2Fcontent%2Fc1df52cb-7b2e-44e0-9e61-74167d1c7624&us_privacy=1---&sentinel=awake
+https://absp-live.akamaized.net/dash/live/2099522/glife3/manifest.mpd?hdntl=exp=1797025117~acl=%2f*~id=14a54b22-c62e-41a4-8f38-ebc6652fd9af~data=hdntl~hmac=01463bc19dfccc501de4288daa9528ab51e56835ca508bbfaa827f15dfb68611&app_bundle=&app_name=iwant&app_store_url=&channel_name=GMALifeTV&conparid=c1df52cb-7b2e-44e0-9e61-74167d1c7624&contentType=Channel&content_id=c1df52cb-7b2e-44e0-9e61-74167d1c7624&content_livestream=1&content_producer_name=GMA&coppa=0&did=440ffda9-1cf4-5790-ae3a-497fa1483f96&dnt=0&dur=0&gdpr=0&gdpr_consent=0&genre=Lifestyle%2CTalk&ifa_type=PPID&language=fil&lmt=0&network_name=GMA&pmxd=%7B%7BPOD_MAX_DUR_MILLIS%7D%7D&rating=13%2B&sid=14a54b22-c62e-41a4-8f38-ebc6652fd9af&title=GMALifeTV&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Safari%2F537.36&url=https%3A%2F%2Fwww.iwanttfc.com%2Fcontent%2Fc1df52cb-7b2e-44e0-9e61-74167d1c7624&us_privacy=1---&sentinel=awake
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PtFq7H2.png" group-title="Local",NET 25
 #EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
@@ -36,11 +36,11 @@ http://136.239.173.26:6610/001/2/ch00000090990000001090/manifest.mpd?AuthInfo=v8
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.iwanttfc.com/
-https://absp-live.akamaized.net/dash/live/2099522/gmapt3/manifest.mpd?hdntl=exp=1796961791~acl=%2f*~id=11efb4d6-d764-444c-8e79-7e3a62da4462~data=hdntl~hmac=939ca8d9db75b46c60ba8c48ea7ae63b67da9cf1c31ab84e0c29d99800485b72&app_bundle=&app_name=iwant&app_store_url=&channel_name=GMAPinoyTV&conparid=19bbe6be-94d1-403c-b7ab-31721eb1c72d&contentType=Channel&content_id=19bbe6be-94d1-403c-b7ab-31721eb1c72d&content_livestream=1&content_producer_name=GMA&coppa=0&did=440ffda9-1cf4-5790-ae3a-497fa1483f96&dnt=0&dur=0&gdpr=0&gdpr_consent=0&genre=News&ifa_type=PPID&language=fil&lmt=0&network_name=GMA&pmxd=%7B%7BPOD_MAX_DUR_MILLIS%7D%7D&rating=13%2B&sid=11efb4d6-d764-444c-8e79-7e3a62da4462&title=GMAPinoyTV&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Safari%2F537.36&url=https%3A%2F%2Fwww.iwanttfc.com%2Fcontent%2F19bbe6be-94d1-403c-b7ab-31721eb1c72d&us_privacy=1---&sentinel=awake
+https://absp-live.akamaized.net/dash/live/2099522/gmapt3/manifest.mpd?hdntl=exp=1797025045~acl=%2f*~id=16459057-a466-49ad-bf6b-655d64d35c12~data=hdntl~hmac=26b862d0e119bc40593e1fed7866004870227ee1ea42572b300169deaecc9d9f&app_bundle=&app_name=iwant&app_store_url=&channel_name=GMAPinoyTV&conparid=19bbe6be-94d1-403c-b7ab-31721eb1c72d&contentType=Channel&content_id=19bbe6be-94d1-403c-b7ab-31721eb1c72d&content_livestream=1&content_producer_name=GMA&coppa=0&did=440ffda9-1cf4-5790-ae3a-497fa1483f96&dnt=0&dur=0&gdpr=0&gdpr_consent=0&genre=News&ifa_type=PPID&language=fil&lmt=0&network_name=GMA&pmxd=%7B%7BPOD_MAX_DUR_MILLIS%7D%7D&rating=13%2B&sid=16459057-a466-49ad-bf6b-655d64d35c12&title=GMAPinoyTV&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Safari%2F537.36&url=https%3A%2F%2Fwww.iwanttfc.com%2Fcontent%2F19bbe6be-94d1-403c-b7ab-31721eb1c72d&us_privacy=1---&sentinel=awake
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jmSggr6.png" group-title="Local" ,GTV
 #EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
-http://136.239.159.18:6610/001/2/ch00000090990000001143/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrwAtJC%2BsmBQ5ARU076BdkhytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001313&contentid=ch00000000000000001313&videoid=ch00000090990000001143&recommendtype=0&userid=1590268675436&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=AAIUZ2MAG7XXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+http://136.239.173.2:6610/001/2/ch00000090990000001143/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrwAtJC%2BsmBQ5ARU076BdkhytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001313&contentid=ch00000000000000001313&videoid=ch00000090990000001143&recommendtype=0&userid=1590268675436&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=AAIUZ2MAG7XXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 group-title="Local" tvg-id="" tvg-logo="https://i.imgur.com/HExB1PH.png" ,RPTV
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -156,7 +156,7 @@ https://ucdn.mediaquest.com.ph/bpk-tv/bilyonaryoch/default/index.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Pjdytf9.png" group-title="Local",INC TV
 #EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
-http://136.239.159.18:6610/001/2/ch00000090990000001092/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrC5ZD%2FYbS0KSGrFVJUNIMkytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001178&contentid=ch00000000000000001178&videoid=ch00000090990000001092&recommendtype=0&userid=1760058453659&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=HILNO5G9U9IXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+http://136.239.173.2:6610/001/2/ch00000090990000001092/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrC5ZD%2FYbS0KSGrFVJUNIMkytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001178&contentid=ch00000000000000001178&videoid=ch00000090990000001092&recommendtype=0&userid=1760058453659&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=HILNO5G9U9IXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fg2iSEI.png" group-title="Local",Cinemax
 #EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
@@ -353,7 +353,7 @@ http://136.239.173.10:6610/001/2/ch00000090990000001155/manifest.mpd?AuthInfo=v8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/D8Y8YXh.png" group-title="Local",Solarflix
 #EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
-http://136.239.159.18:6610/001/2/ch00000090990000001243/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpbUxUxZzyq5Czg7gUnQAcvytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001543&contentid=ch00000000000000001543&videoid=ch00000090990000001243&recommendtype=0&userid=1633620334084&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=B91ZY82QQ8UXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+http://136.239.173.2:6610/001/2/ch00000090990000001243/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpbUxUxZzyq5Czg7gUnQAcvytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001543&contentid=ch00000000000000001543&videoid=ch00000090990000001243&recommendtype=0&userid=1633620334084&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=B91ZY82QQ8UXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 group-title="Local" tvg-id="" tvg-logo="https://i.imgur.com/2yDfuMM.png" ,AllTV
 #EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
@@ -564,10 +564,9 @@ https://tvcdn.tv.telia.lt/live/eds/Disney_Channel_H/DASH_5_CPIX_NPVR/Disney_Chan
 #KODIPROP:inputstream.adaptive.license_key=1ecc83e1cbb1f4c1bd3343845f55b361:560a022b2d0e0909420fd363101b2e3b
 https://tvcdn.tv.telia.lt/live/eds/Disney_Junior_H/DASH_5_CPIX_NPVR/Disney_Junior_H.mpd
 #EXTINF:-1 group-title="Local" tvg-id="" tvg-logo="https://i.imgur.com/HKCPVyT.png",Nick Jr
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=46beefe8a4d11f36822b75d9a67a42be:e94946dcfd579b24e2c41a1cb051e18a
-https://tvcdn.tv.telia.lt/live/eds/Nick_Jr_H/DASH_5_CPIX_NPVR/Nick_Jr_H.mpd
+#EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
+http://136.239.173.2:6610/001/2/ch00000090990000001215/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BroUjrgwleoSk5QhQ%2F3YakaytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001463&contentid=ch00000000000000001463&videoid=ch00000090990000001215&recommendtype=0&userid=1934700137806&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=YE9AO4IOJFRXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/xRRYYuB.png" group-title="Local",NatGeo History
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7bc01ff11a011cdc47a27cd8ea5f3a3:64c22630a86bf1fbe3b3629cea6bc994
@@ -730,7 +729,7 @@ http://136.239.173.26:6610/001/2/ch00000090990000001123/manifest.mpd?AuthInfo=v8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5c6oY2l.png" group-title="CHANNELS",Cartoonito
 #EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
-http://136.239.159.18:6610/001/2/ch00000090990000001125/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoZQDeIq8A03ROpfeWN75MYytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001238&contentid=ch00000000000000001238&videoid=ch00000090990000001125&recommendtype=0&userid=1642489849443&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=9X3U5ZPDLQVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+http://136.239.173.2:6610/001/2/ch00000090990000001125/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoZQDeIq8A03ROpfeWN75MYytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001238&contentid=ch00000000000000001238&videoid=ch00000090990000001125&recommendtype=0&userid=1642489849443&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=9X3U5ZPDLQVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yeSJwSz.png" group-title="CHANNELS",Eurosport
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
@@ -756,7 +755,7 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/6fp3ob
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.iwanttfc.com/
-https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/tapsilog/default/index.mpd?hdntl=exp=1796874760~acl=%2f*~id=5J0aTL9a8_JZsWrlPZLZIiBQzyQq_8XZPaltdKk34mPL9tzxttCO5A~data=hdntl~hmac=0fbdc1f23a22199d05e14b1de5f5f567d9e2dc61d35dd78970267d09e1ceb50a&cp_ts=1796788360317_1
+https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/tapsilog/default/index.mpd?hdntl=exp=1797085883~acl=%2f*~id=5J0aTL9a8_JZsWrlPZLZIiBQzyQq_8XZPaltdKk34mPL9tzxttCO5A~data=hdntl~hmac=1e7ba28e88c3bc438cb7e1da7102e3a3047472552b73fd0357952599ae762856&cp_ts=1796999483355_1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/V25K1GL.png" group-title="Local",Movie Sphere
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cjUJD03.png" group-title="Local",MUX World
@@ -775,3 +774,18 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209412/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-209395/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4u7Id5e.png" group-title="Local",AXN Movies
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:-1 group-title="Local" tvg-logo="https://i.imgur.com/Mgy7brc.png",TFC
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9568cc84e1d944f38eac304517eab6fd:2c8306892361e3fba18cb142f31ec775
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-tfcasia-dash-abscbnono/index.mpd
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nZUFxCr.png" group-title="Local",GO Community
+https://183.giatvcdn.com/ssh101/ssh101/communitytvcalt/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lwv8OBq.png" group-title="", Premier Football
+#EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
+http://136.239.173.2:6610/001/2/ch00000090990000001127/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqqxWqB5I3LphK7WUAFquWrytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001293&contentid=ch00000000000000001293&videoid=ch00000090990000001127&recommendtype=0&userid=1446387897422&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=OY4RBOUL5WXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7ZCSX4F.png" group-title="", Filam TV
+#EXTVLCOPT:http-referrer=http://001.live_hls.zte.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; STB) AppleWebKit/537.36
+http://136.239.173.2:6610/001/2/ch00000090990000001195/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq9JT56AWWQTbgfAlCVVWODytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001417&contentid=ch00000000000000001417&videoid=ch00000090990000001195&recommendtype=0&userid=1009271710165&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=95UH4551P7JXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
